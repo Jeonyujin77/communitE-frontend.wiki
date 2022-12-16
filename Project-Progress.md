@@ -4,25 +4,25 @@
 
 ## 프로젝트 기본설정
 
-- [ ] 필수 의존성을 설치
+- [x] 필수 의존성을 설치
 - [ ] 필요한 `.gitignore`처리하기 (`.env` 에 서버 api 엔드포인트 숨기기, `db.json`을 버전관리에서 제외)
 
 <br>
 
 ## 글로벌 설정 & 기능 
 
-- [ ] 필요한 redux `store`, `reducer` 설정
-- [ ] `dev` 환경에서만 `redux devtool`이 활성화 되었는가
-- [ ] `axios` api 호출 함수들을 구성하고 `thunk` 적용
+- [x] 필요한 redux `store`, `reducer` 설정
+- [x] `dev` 환경에서만 `redux devtool`이 활성화 되었는가
+- [x] `axios` api 호출 함수들을 구성하고 `thunk` 적용
 
 <br>
 
 ## 최소한의 공통 컴포넌트 구현 
 
-- [ ] header, Section
-- [ ] Button
-- [ ] Input
-- [ ] Modal
+- [x] header, Section
+- [x] Button
+- [x] Input
+- [x] Modal
 
 <br>
 
