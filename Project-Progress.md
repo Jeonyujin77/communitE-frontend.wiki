@@ -2,14 +2,14 @@
 
 <br>
 
-## 프로젝트 기본설정
+## 프로젝트 기본설정 [#Jeonyujin77](https://github.com/Jeonyujin77)
 
 - [x] 필수 의존성을 설치
 - [x] 필요한 `.gitignore`처리하기 (`.env` 에 서버 api 엔드포인트 숨기기, `db.json`을 버전관리에서 제외)
 
 <br>
 
-## 글로벌 설정 & 기능 
+## 글로벌 설정 & 기능 [#Jeonyujin77](https://github.com/Jeonyujin77)
 
 - [x] 필요한 redux `store`, `reducer` 설정
 - [x] `dev` 환경에서만 `redux devtool`이 활성화 되었는가
@@ -17,7 +17,7 @@
 
 <br>
 
-## 최소한의 공통 컴포넌트 구현 
+## 최소한의 공통 컴포넌트 구현 [#Jeonyujin77](https://github.com/Jeonyujin77)
 
 - [x] header, Section
 - [x] Button
@@ -27,7 +27,7 @@
 <br>
 
 
-## 페이지
+## 페이지 [#Jeonyujin77](https://github.com/Jeonyujin77)
 
 - [x] route 및 페이지 UI 구성
 
@@ -46,13 +46,13 @@
 - [ ] `페이지네이션`으로 조회할 수 있다.`(우선순위: 하)`
 <br>
 
-**회원가입페이지 
+**회원가입페이지 [#Jeonyujin77](https://github.com/Jeonyujin77)
 
 - [x] `회원가입페이지`에서 각 항목들을 입력하여 `회원가입`을 할 수 있다. 
 - [x] 각 항목에 대한 유효성 검증이 모두 통과해야만 `회원가입`이 가능하다. 
 <br>
 
-**로그인페이지 
+**로그인페이지 [#Jeonyujin77](https://github.com/Jeonyujin77)
 
 - [x] 아이디와 비밀번호를 확인하여 모두 일치하면 `로그인`이 가능하다.
 <br>
@@ -94,7 +94,7 @@
 
 <br>
 
-**마이페이지 
+**마이페이지 [#Jeonyujin77](https://github.com/Jeonyujin77)
 
 - [x] `마이페이지`에서 `프로필수정`버튼 클릭 시 마이페이지수정으로 이동한다.
 - [x] 사용자가 작성한 게시글을 리스트로 보여준다.
@@ -102,7 +102,7 @@
 - [x] 로그인을 한 경우에만 조회가 가능하다.
 <br>
 
-**마이페이지 수정
+**마이페이지 수정 [#Jeonyujin77](https://github.com/Jeonyujin77)
 
 - [x] 해당 사용자의 `프로필`, `닉네임`을 보여줄 수 있어야 한다.
 - [x] `프로필`, `닉네임`을 수정할 수 있다.
@@ -110,7 +110,7 @@
 
 <br>
 
-## 배포
+## 배포 [#Jeonyujin77](https://github.com/Jeonyujin77)
 
 - [x] 리액트 어플리케이션 배포
 
